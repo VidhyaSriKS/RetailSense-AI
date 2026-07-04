@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+.venv/
+venv/
+env/
+ENV/
+frontend/src/assets/*.mp4
+backend/app/ai_services/*.mp4
+backend/app/ai_services/*.pt
+backend/app/ai_services/*.pth
+backend/app/ai_services/*.bin
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+
+# Build and test outputs
+dist/
+build/
+coverage/
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
