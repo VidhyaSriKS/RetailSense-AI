@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # RetailSense AI Full-Stack Project
 
 This is a full-stack application containing both a frontend UI and a backend API.
@@ -45,9 +45,3 @@ This is a full-stack application containing both a frontend UI and a backend API
    ```bash
    uvicorn main:app --reload
    ```
-
-The backend API will be running at `http://localhost:8000`.
-You can view the interactive API documentation at `http://localhost:8000/docs`.
-=======
-# RetailSense-AI
->>>>>>> 387b3a0db23af16da68628088f4488089ce5b8cc
